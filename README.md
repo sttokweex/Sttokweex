@@ -2,7 +2,7 @@
 <h1 align="center">👋 Hi! I'm Kirill — Fullstack Developer</h1>
 
 <p align="center">
-  <strong>3 years of experience • React • TypeScript • Node • Nest • Architecture • UI/UX • Optimization</strong>
+  <strong>4 years of experience • React • TypeScript • Node • Nest • Architecture • UI/UX • Optimization</strong>
 </p>
 
 <p align="center">
