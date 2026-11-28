@@ -1,8 +1,8 @@
 <!-- HEADER -->
-<h1 align="center">👋 Hi! I'm Kirill — Frontend Developer</h1>
+<h1 align="center">👋 Hi! I'm Kirill — Fullstack Developer</h1>
 
 <p align="center">
-  <strong>3 years of experience • React • TypeScript • Architecture • UI/UX • Optimization</strong>
+  <strong>3 years of experience • React • TypeScript • Node • Nest • Architecture • UI/UX • Optimization</strong>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 ---
 
 ## 🚀 About Me
-Frontend developer with **3 years of experience**, focused on building fast, clear, and maintainable interfaces.  
+Fullstack developer with **4 years of experience**, focused on building fast, clear, and maintainable interfaces.  
 I enjoy clean architecture, thoughtful UX, and modern tech stacks.
 
 ---
